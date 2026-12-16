@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties, MouseEvent, ReactNode } from "react";
+import { AnimatePresence, motion } from "framer-motion";
+import confetti from "canvas-confetti";
 import gsap from "gsap";
 import { AnimatePresence, motion } from "framer-motion";
 import confetti from "canvas-confetti";

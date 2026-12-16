@@ -1,9 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties, MouseEvent, ReactNode } from "react";
-import { AnimatePresence, motion } from "framer-motion";
-import confetti from "canvas-confetti";
 import gsap from "gsap";
 import { AnimatePresence, motion } from "framer-motion";
+// @ts-expect-error: @types/canvas-confetti отсутствует в package-lock.json
 import confetti from "canvas-confetti";
 import {
   Activity,
